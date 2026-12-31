@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Jua&family=Mogra&display=swap" rel="stylesheet">
   <title>The Cozy Coffee</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -23,8 +26,8 @@
     <section class="hero-section">
       <div class="hero">
         <img src="hero.jpg" alt="hero image of a coffee" class="hero-img">
-        <p class="para">A Little Better with every sip.........</p>
-        <button class="btn">Pre-Order</button>
+        <p class="para">A Little Better<br> with every sip.........</p>
+        <button type="button" class="btn">Pre-Order</button>
       </div>
     </section>
     <section class="card-section-1">
@@ -54,40 +57,61 @@
     </section>
     <section class="card-section-2">
       <h2 id="our-menu">Our Menu</h2>
-      <div class="templete-3">
+      <di`v class="templete-3">
         <div class="card-2">
-          <img src="cappuccino.jpg" alt="cappuccino in cup">
+          <div class="card-photo">
+            <img src="cappuccino.jpg" alt="cappuccino in cup">
+          <button type="button" class="add-btn" aria-label="add Cappuccino">+</button>
+          </div>
           <h4>Cappuccino</h4>
           <span>₹120.0</span>
         </div>
         <div class="card-2">
-          <img src="chocolate-cookie.jpg" alt="chocolate-cookie in a plate">
+          <div class="card-photo">
+            <img src="chocolate-cookie.jpg" alt="chocolate-cookie in a plate">
+            <button type="button" class="add-btn" aria-label="add Chocolate-Cookie">+</button>
+          </div>
           <h4>Chocolate-Cookie</h4>
           <span>₹100.0</span>
         </div>
         <div class="card-2">
-          <img src="croissant.jpg" alt="croissant in a plate">
-          <h4>Croissant</h4>
+          <div class="card-photo">
+            <img src="croissant.jpg" alt="croissant in a plate">
+            <button type="button" class="add-btn" aria-label="add Croissant">+</button>
+          </div>
+            <h4>Croissant</h4>
           <span>₹110.0</span>
         </div>
         <div class="card-2">
-          <img src="iced-latte.jpg" alt="fully chilled latte">
+          <div class="card-photo">
+            <img src="iced-latte.jpg" alt="fully chilled latte">
+            <button type="button" class="add-btn" aria-label="add Iced-Latte">+</button>
+          </div>
           <h4>Iced-Latte</h4>
           <span>₹160.0</span>
         </div>
         <div class="card-2">
-          <img src="iced-matcha.jpg" alt="fully chilled matcha">
+          <div class="card-photo">
+            <img src="iced-matcha.jpg" alt="fully chilled matcha">
+            <button type="button" class="add-btn" aria-label="add Iced-Matcha">+</button>
+          </div>
           <h4>Iced-Matcha</h4>
           <span>₹170.0</span>
         </div>
         <div class="card-2">
-          <img src="espresso.jpg" alt="cup full of espresso">
+          <div class="card-photo">
+            <img src="espresso.jpg" alt="cup full of espresso">
+            <button type="button" class="add-btn" aria-label="add Espresso">+</button>
+          </div>
           <h4>Espresso</h4>
           <span>₹105.0</span>
         </div>
       </div>
-      <button class="btn-1">Pre-Order</button>
     </section>
+      <div class="pre-order">
+      <button type="button" class="btn-1" aria-label="Pre-Order" >Pre-Order</button>
+      <span class="ord-no">0</span>
+      </div>
     <section class="templete-4">
       <div class="heading-2">
         <h3>If you are reading this means you have time... Let me explain our legacy...</h3>
@@ -111,7 +135,7 @@
           <a href="#">Instagram</a><a href="#">Mail</a><a href="#">Telephone</a><a href="#">Location</a>
         </div>
         <div class="nvg">
-          <a href="#home">home</a><a href="#our-menu">Our Menu</a>
+          <a href="#home" class="ft-home">home</a><a href="#our-menu">Our Menu</a>
         </div>
         <div class="policy">
           <a href="#">privacy policy</a><a href="#">About Us</a><a href="#">Terms & Conditions</a>
