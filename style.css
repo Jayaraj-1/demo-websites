@@ -23,6 +23,7 @@
 body {
   background-color: var(--bg);
   font-family: "Iosvka Charon Mono","Jua","mogra",Arial,  sans-serif;
+  margin: 0;
 }
 h2{
   font-size: 50px;
@@ -212,6 +213,8 @@ nav a {
   display: flex;
   justify-content: center;
   position: relative;
+  width:fit-content;
+  margin-inline: auto;
 }
 
 .ord-no {
@@ -221,8 +224,9 @@ nav a {
   width: 20px;
   font-size: 18px;
   text-align: center;
-  right: 40%;
-  transform: translateY(15%) translateX(-20%);
+  right: 0;
+  top: 0;
+  
 
 }
 
