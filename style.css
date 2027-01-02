@@ -206,6 +206,7 @@ nav ul:hover {
   width: 260px;
   flex-shrink: 0;
   margin: 20px 10px;
+  scroll-behavior: smooth;
 }
 .card-2 h4{
   font-size: 20px;
@@ -315,7 +316,7 @@ nav ul:hover {
   flex-wrap: wrap;
   word-spacing: 1px;
 }
-.heading-2 {
+#heading-2 {
   font-weight: bolder;
   font-size: 25.5px;
 }
@@ -358,6 +359,12 @@ nav ul:hover {
   border-right: 2px  solid var(--text);
   padding-right: 5px;
   margin-right: 5px;
+}
+.nvg span {
+  display: flex;
+  font-size: 20px;
+  width: 250px;
+  color: var(--text);
 }
 
 .policy {

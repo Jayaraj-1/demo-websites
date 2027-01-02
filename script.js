@@ -54,7 +54,7 @@ function showOrder() {
     subBtn.textContent = "Confirm Order";
 
 if (cart.length === 0) {
-  orderMessage.textContent = "Your cart is empty. Tap + to add an item.";
+  orderMessage.textContent = "Your cart is empty. add items for checkout";
   totalText.textContent = "";
   subBtn.disabled = true;
 } else {
