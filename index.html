@@ -142,5 +142,16 @@
       </section>
     </footer>
   </main>
+  <dialog id="order" aria-labelledby="orderTitle">
+  <h2 id="orderTitle">Your order</h2>
+  <ul id="orderItems"></ul>
+  <p id="orderTotal"></p>
+  <p id="orderMessage" role="status"></p>
+  <form method="dialog">
+    <button type="button" id="btn-sub" aria-label="confrm order">Order</button>
+    <br><button type="button" id="btn-bck">Back</button>
+  </form>
+</dialog>
+  <script src="script.js"></script>
 </body>
 </html>
